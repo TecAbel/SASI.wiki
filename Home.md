@@ -11,7 +11,7 @@ Por el momento, GC procesa esta información a mano, en un formato impreso en ex
 
 Por estas razones, nace la necesidad de adquirir un software a la medida, que no añada prácticas, sino, que digitalice las prácticas que ya se tienen, de modo que no se añadirá responsabilidad al técnico mas que seguir anotando exactamente la misma información pero en formularios.
 
-##Las bases de SASI
+## Las bases de SASI
 
 Primeramente, los problemas de GC se pueden resolver con una base de datos, pero resulta tedioso digitar comandos SQL para una inserción de datos y la consulta de estos mismos, así que lo que se necesita es sí una base de datos pero también una interfaz de usuario (GUI).
 
